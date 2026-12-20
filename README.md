@@ -1,6 +1,6 @@
 # **Data Visualization Seaborn**
 
-### Author : Bhaswati Biswas
+<p style = "font-size: 18px; "><b>Author,/b> : Bhaswati Biswas</p>
 
 A structured collection of data visualization notebooks focusing on statistical plotting, trend analysis, and scientific data representation using Seaborn and Matplotlib.
 
