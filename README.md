@@ -8,4 +8,6 @@ A structured collection of data visualization notebooks focusing on statistical 
 
 1. **hello__seaborn.ipynb** : Introduction to Seaborn and Matplotlib setup, figure sizing, and multi-series time-series line plotting.
 
-2. **exercise_line_chart.ipynb** : Time-series data preview, multi-line comparative trend visualization, and single-series subset line plotting.
+2. **line_chart.ipynb** : Time-series data preview, multi-line comparative trend visualization, and single-series subset line plotting.
+
+3. **bar_charts_and_heatmaps.ipynb** : Categorical data comparison using bar charts and multi-variable matrix visualization using annotated heatmaps.
