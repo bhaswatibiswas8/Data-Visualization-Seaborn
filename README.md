@@ -15,3 +15,11 @@ A structured collection of data visualization notebooks focusing on statistical 
 4. **`scatter_plots.ipynb`** : Correlation and relationship analysis using scatter plots, linear regression trendlines (`lmplot`), and categorical distribution (`swarmplot`).
 
 5. **`choosing_plot_types_and_custom_styles.ipynb`** : Customizing figure aesthetics and themes (`sns.set_style`) with multi-series comparative trend plotting.
+
+6.  **`count-plot.ipynb`** : Categorical frequency analysis of satellite communication links using horizontal count plots (`sns.countplot`), multi-variable grouping (`hue`), and custom hex color palettes.
+
+## **Tools & Libraries**
+> 1. Python
+> 2. Pandas (Data manipulation and structuring)
+> 3. Seaborn & Matplotlib (Statistical data visualization)
+ 
