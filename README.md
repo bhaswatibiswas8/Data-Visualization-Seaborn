@@ -20,6 +20,6 @@ A structured collection of data visualization notebooks focusing on statistical 
 
 ## **Tools & Libraries**
 > 1. Python
-> 2. Pandas (Data manipulation and structuring)
-> 3. Seaborn & Matplotlib (Statistical data visualization)
+> 2. Pandas  (Data manipulation and structuring)
+> 3. Seaborn  &  Matplotlib (Statistical data visualization)
  
