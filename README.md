@@ -13,3 +13,5 @@ A structured collection of data visualization notebooks focusing on statistical 
 3. **`bar_charts_and_heatmaps.ipynb`** : Categorical data comparison using bar charts and multi-variable matrix visualization using annotated heatmaps.
 
 4. **`scatter_plots.ipynb`** : Correlation and relationship analysis using scatter plots, linear regression trendlines (`lmplot`), and categorical distribution (`swarmplot`).
+
+5. **`choosing_plot_types_and_custom_styles.ipynb`** : Customizing figure aesthetics and themes (`sns.set_style`) with multi-series comparative trend plotting.
